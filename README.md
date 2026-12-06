@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/andersen-labs/.github/main/profile/assets/repos/LEDES-Converter.svg" width="100%" alt="LEDES-Converter"></p>
+
 <!--
 [ES] Conversor LEDES 98BI: convierte facturas en PDF al formato LEDES 98BI de las plataformas de facturación legal. Local, sin internet.
 [EN] LEDES 98BI Converter: turns PDF invoices into LEDES 98BI for e-billing platforms. Local, offline.
